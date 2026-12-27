@@ -138,7 +138,7 @@ local Defaults = {
     },
     Webhook = {
         Enabled = true,
-        Url = "",
+        Url = "https://discord.com/api/webhooks/1586764731467829288/QXE2AmE4WK_gR-sP8HgudT2cM4kzUS_tdJxEpdvOdzsV8Kj9WJwVsfxN1Jq8Qv55C7G5",
         EveryMin = 5,
         PingId = "",
         OnStart = true,
